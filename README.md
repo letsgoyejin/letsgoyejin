@@ -8,7 +8,7 @@ Research interests: Vision-Language Models, hallucination analysis & mitigation.
 - **Fine-Grained Multi-Image Object Hallucination Benchmark**  
   Joonki Min\*, Chaeyun Kim\*, Hyungwook Choi, **Yejin Kim**, Kihyun Kim, Yohan Jo†, Joonseok Lee†  
   *CVPR 2026*  
-  [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Fine-Grained_Multi_Image_Object_Hallucination_Benchmark_CVPR_2026_paper.html) [[arXiv]](https://arxiv.org/abs/2608.30653)
+  [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Fine-Grained_Multi_Image_Object_Hallucination_Benchmark_CVPR_2026_paper.html)
 
 - **A More Word-like Image Tokenization for MLLMs**  
   Hyun Lee, Hyemin Jeong, **Yejin Kim**, Hyungwook Choi, Hyunsoo Cho, Soo Kyung Kim, Joonseok Lee  
@@ -23,7 +23,7 @@ Research interests: Vision-Language Models, hallucination analysis & mitigation.
 - **Towards Motion-aware Referring Image Segmentation**  
   Chaeyun Kim\*, Seunghoon Yi\*, **Yejin Kim**, Yohan Jo, Joonseok Lee†  
   *AISTATS 2026*  
-  [[Paper]](https://proceedings.mlr.press/v300/kim26a.html) [[arXiv]](https://arxiv.org/abs/2603.17413) [[Project Page]](https://golddohyun.github.io/MRaCL)
+  [[Paper]](https://proceedings.mlr.press/v300/kim26a.html) [[Project Page]](https://golddohyun.github.io/MRaCL)
 
 \* Equal contribution, † Corresponding author
 
