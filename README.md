@@ -1,6 +1,6 @@
 # Hi, I'm Yejin Kim 👋
 
-M.S. student at the Graduate School of Data Science, Seoul National University. 
+M.S. student at the Graduate School of Data Science, Seoul National University.  
 Research interests: Vision-Language Models, hallucination analysis & mitigation.
 
 ## 📄 Publications
