@@ -11,7 +11,7 @@ Research interests: Vision-Language Models, hallucination analysis & mitigation.
   [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Fine-Grained_Multi_Image_Object_Hallucination_Benchmark_CVPR_2026_paper.html)
 
 - **A More Word-like Image Tokenization for MLLMs**  
-  Hyun Lee, Hyemin Jeong, **Yejin Kim**, Hyungwook Choi, Hyunsoo Cho, Soo Kyung Kim, Joonseok Lee  
+    Hyun Lee, Hyemin Jeong, **Yejin Kim**, Hyungwook Choi, Hyunsoo Cho†, Soo Kyung Kim†, Joonseok Lee†
   *CVPR 2026*  
   [[Paper]](https://arxiv.org/abs/2605.17954) [[Code]](https://github.com/snuviplab/DiVT)
 
